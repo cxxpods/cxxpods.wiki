@@ -1,0 +1,1 @@
+all command line options and current implementation status
